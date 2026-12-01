@@ -1823,32 +1823,32 @@
       "url": "https://github.com/themesberg/flowbite-vue/issues/472",
       "repo": "themesberg/flowbite-vue",
       "date": "2026-11-04T18:29:25Z",
-      "closedAt": null,
-      "closingPeriod": "Open"
+      "closedAt": "2026-11-11T20:06:19Z",
+      "closingPeriod": 7
     },
     {
       "title": "`package.json`: build tools listed as runtime dependencies, exact pins causing duplicate installs",
       "url": "https://github.com/themesberg/flowbite-vue/issues/471",
       "repo": "themesberg/flowbite-vue",
       "date": "2026-11-04T18:29:24Z",
-      "closedAt": null,
-      "closingPeriod": "Open"
+      "closedAt": "2026-11-06T00:00:21Z",
+      "closingPeriod": 1
     },
     {
       "title": "The ESM entry inlines every dependency and tree-shakes poorly. Per-component chunks exist but aren't exported",
       "url": "https://github.com/themesberg/flowbite-vue/issues/470",
       "repo": "themesberg/flowbite-vue",
       "date": "2026-11-04T18:29:23Z",
-      "closedAt": null,
-      "closingPeriod": "Open"
+      "closedAt": "2026-11-11T13:07:45Z",
+      "closingPeriod": 7
     },
     {
       "title": "Provide an exported Tailwind source entry, so consumers don't have to `@source` a hand-written path into `node_modules`",
       "url": "https://github.com/themesberg/flowbite-vue/issues/469",
       "repo": "themesberg/flowbite-vue",
       "date": "2026-11-04T18:29:21Z",
-      "closedAt": null,
-      "closingPeriod": "Open"
+      "closedAt": "2026-11-11T22:36:50Z",
+      "closingPeriod": 7
     },
     {
       "title": "The prebuilt CSS includes utilities used only by the docs, and compiles `dark:` as a media query",
@@ -1863,8 +1863,8 @@
       "url": "https://github.com/themesberg/flowbite-vue/issues/467",
       "repo": "themesberg/flowbite-vue",
       "date": "2026-11-04T18:29:18Z",
-      "closedAt": null,
-      "closingPeriod": "Open"
+      "closedAt": "2026-11-11T18:10:25Z",
+      "closingPeriod": 7
     },
     {
       "title": "Worktree sandboxes mount the host .git read-write, so hooks and config written in the container run on the host",
@@ -1879,8 +1879,8 @@
       "url": "https://github.com/themesberg/flowbite-vue/issues/465",
       "repo": "themesberg/flowbite-vue",
       "date": "2026-09-08T11:10:01Z",
-      "closedAt": null,
-      "closingPeriod": "Open"
+      "closedAt": "2026-11-11T22:36:52Z",
+      "closingPeriod": 64
     },
     {
       "title": "Eslint warning: 'ring-3 is not a Tailwind CSS class!'",
@@ -2633,14 +2633,6 @@
       "repo": "Sqrcz/numerik-js",
       "date": "2026-11-25T02:06:58Z",
       "createdAt": "2026-11-11T02:08:05Z",
-      "firstCommentedAt": null
-    },
-    {
-      "title": "chore(deps): bump actions/setup-node from 7.0.0 to 7.1.0",
-      "url": "https://github.com/themesberg/flowbite-vue/pull/466",
-      "repo": "themesberg/flowbite-vue",
-      "date": "2026-11-05T00:16:36Z",
-      "createdAt": "2026-10-13T12:24:59Z",
       "firstCommentedAt": null
     },
     {
