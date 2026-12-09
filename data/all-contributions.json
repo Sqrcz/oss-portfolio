@@ -1,6 +1,22 @@
 {
   "pullRequests": [
     {
+      "title": "fix(docs): clean Netlify installs and update dependencies to latest",
+      "url": "https://github.com/Sqrcz/numerik-js/pull/55",
+      "repo": "Sqrcz/numerik-js",
+      "date": "2026-12-08T22:30:21Z",
+      "mergedAt": "2026-12-08T22:48:53Z",
+      "reviewPeriod": 0
+    },
+    {
+      "title": "ci: pin actions, scope permissions, add composer audit and Dependabot",
+      "url": "https://github.com/Sqrcz/numerik-laravel/pull/34",
+      "repo": "Sqrcz/numerik-laravel",
+      "date": "2026-12-08T22:17:42Z",
+      "mergedAt": "2026-12-08T22:23:28Z",
+      "reviewPeriod": 0
+    },
+    {
       "title": "chore(release): 0.5.0",
       "url": "https://github.com/themesberg/flowbite-vue/pull/491",
       "repo": "themesberg/flowbite-vue",
@@ -23,6 +39,14 @@
       "date": "2026-11-19T22:18:00Z",
       "mergedAt": "2026-11-19T22:23:27Z",
       "reviewPeriod": 0
+    },
+    {
+      "title": "ci: test on Node 26 and publish with Node 26",
+      "url": "https://github.com/Sqrcz/numerik-js/pull/52",
+      "repo": "Sqrcz/numerik-js",
+      "date": "2026-11-15T19:31:31Z",
+      "mergedAt": "2026-12-08T22:04:11Z",
+      "reviewPeriod": 23
     },
     {
       "title": "ci: pin pnpm via packageManager so Dependabot keeps lockfile overrides",
@@ -2631,7 +2655,7 @@
       "title": "chore(deps): bump the docs group across 1 directory with 3 updates",
       "url": "https://github.com/Sqrcz/numerik-js/pull/50",
       "repo": "Sqrcz/numerik-js",
-      "date": "2026-12-02T02:07:04Z",
+      "date": "2026-12-08T23:01:27Z",
       "createdAt": "2026-11-11T02:08:05Z",
       "firstCommentedAt": null
     },
