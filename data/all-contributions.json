@@ -1,6 +1,22 @@
 {
   "pullRequests": [
     {
+      "title": "fix(docs): override svgo dependencies to clear domutils advisories",
+      "url": "https://github.com/Sqrcz/numerik-js/pull/60",
+      "repo": "Sqrcz/numerik-js",
+      "date": "2026-12-23T17:33:05Z",
+      "mergedAt": "2026-12-23T17:40:51Z",
+      "reviewPeriod": 0
+    },
+    {
+      "title": "fix(docs): override svgo dependencies to clear domutils advisories",
+      "url": "https://github.com/Sqrcz/numerik/pull/113",
+      "repo": "Sqrcz/numerik",
+      "date": "2026-12-23T17:16:47Z",
+      "mergedAt": "2026-12-23T17:29:31Z",
+      "reviewPeriod": 0
+    },
+    {
       "title": "fix(docs): clean Netlify installs and update dependencies to latest",
       "url": "https://github.com/Sqrcz/numerik-js/pull/55",
       "repo": "Sqrcz/numerik-js",
