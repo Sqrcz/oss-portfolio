@@ -1931,9 +1931,25 @@
       "closingPeriod": "Open"
     },
     {
+      "title": "Eslint warning: 'ring-3 is not a Tailwind CSS class!'",
+      "url": "https://github.com/bergside/flowbite/issues/1025",
+      "repo": "bergside/flowbite",
+      "date": "2025-01-26T07:45:58Z",
+      "closedAt": null,
+      "closingPeriod": "Open"
+    },
+    {
       "title": "Progress bar component with label inside doesn't support small % values.",
       "url": "https://github.com/themesberg/flowbite/issues/1016",
       "repo": "themesberg/flowbite",
+      "date": "2025-01-09T10:02:45Z",
+      "closedAt": null,
+      "closingPeriod": "Open"
+    },
+    {
+      "title": "Progress bar component with label inside doesn't support small % values.",
+      "url": "https://github.com/bergside/flowbite/issues/1016",
+      "repo": "bergside/flowbite",
       "date": "2025-01-09T10:02:45Z",
       "closedAt": null,
       "closingPeriod": "Open"
@@ -2927,6 +2943,14 @@
       "title": "Progress: The bar has wrong radius in small percentages.",
       "url": "https://github.com/themesberg/flowbite/issues/439",
       "repo": "themesberg/flowbite",
+      "date": "2025-01-09T10:07:48Z",
+      "createdAt": "2023-02-08T15:23:24Z",
+      "firstCommentedAt": null
+    },
+    {
+      "title": "Progress: The bar has wrong radius in small percentages.",
+      "url": "https://github.com/bergside/flowbite/issues/439",
+      "repo": "bergside/flowbite",
       "date": "2025-01-09T10:07:48Z",
       "createdAt": "2023-02-08T15:23:24Z",
       "firstCommentedAt": null
