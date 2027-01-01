@@ -30,15 +30,15 @@ This is a summary of all contributions fetched since the initial tracking year (
 
 | Category | Total Count |
 | :--- | :--- |
-| **All-Time Contributions** | 🚀 **353** |
+| **All-Time Contributions** | 🚀 **349** |
 | Merged PRs | 228 |
 | Reviewed PRs | 63 |
-| Issues | 16 |
-| Collaborations | 46 |
+| Issues | 14 |
+| Collaborations | 44 |
 
 ### Repository Summary
 
 | Category | Total |
 | :--- | :--- |
-| **Unique Repositories** | 9 |
-| **Years Tracked** | 4 |
+| **Unique Repositories** | 8 |
+| **Years Tracked** | 5 |

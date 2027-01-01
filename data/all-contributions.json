@@ -1924,25 +1924,9 @@
     },
     {
       "title": "Eslint warning: 'ring-3 is not a Tailwind CSS class!'",
-      "url": "https://github.com/themesberg/flowbite/issues/1025",
-      "repo": "themesberg/flowbite",
-      "date": "2025-01-26T07:45:58Z",
-      "closedAt": null,
-      "closingPeriod": "Open"
-    },
-    {
-      "title": "Eslint warning: 'ring-3 is not a Tailwind CSS class!'",
       "url": "https://github.com/bergside/flowbite/issues/1025",
       "repo": "bergside/flowbite",
       "date": "2025-01-26T07:45:58Z",
-      "closedAt": null,
-      "closingPeriod": "Open"
-    },
-    {
-      "title": "Progress bar component with label inside doesn't support small % values.",
-      "url": "https://github.com/themesberg/flowbite/issues/1016",
-      "repo": "themesberg/flowbite",
-      "date": "2025-01-09T10:02:45Z",
       "closedAt": null,
       "closingPeriod": "Open"
     },
@@ -2684,14 +2668,6 @@
   ],
   "collaborations": [
     {
-      "title": "chore(deps): bump the docs group across 1 directory with 3 updates",
-      "url": "https://github.com/Sqrcz/numerik-js/pull/50",
-      "repo": "Sqrcz/numerik-js",
-      "date": "2026-12-08T23:01:27Z",
-      "createdAt": "2026-11-11T02:08:05Z",
-      "firstCommentedAt": null
-    },
-    {
       "title": "[Enhancement] Requesting allowing of adding additional classes to components",
       "url": "https://github.com/themesberg/flowbite-vue/issues/244",
       "repo": "themesberg/flowbite-vue",
@@ -2937,14 +2913,6 @@
       "repo": "themesberg/flowbite-vue",
       "date": "2025-01-16T06:04:06Z",
       "createdAt": "2024-11-26T12:22:46Z",
-      "firstCommentedAt": null
-    },
-    {
-      "title": "Progress: The bar has wrong radius in small percentages.",
-      "url": "https://github.com/themesberg/flowbite/issues/439",
-      "repo": "themesberg/flowbite",
-      "date": "2025-01-09T10:07:48Z",
-      "createdAt": "2023-02-08T15:23:24Z",
       "firstCommentedAt": null
     },
     {
